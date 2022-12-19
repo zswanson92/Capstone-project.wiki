@@ -5,3 +5,6 @@ Ideal User Experience
 
 ## [Features](https://github.com/zswanson92/Capstone-project/wiki/Features-List)
 MVP Features List
+
+## [Wireframes](https://github.com/zswanson92/Capstone-project/wiki/Wireframes)
+WireFrames
