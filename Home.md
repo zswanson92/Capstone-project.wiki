@@ -2,3 +2,6 @@
 
 ## [User Stories](https://github.com/zswanson92/Capstone-project/wiki/User-Stories)
 Ideal User Experience
+
+## [Features](https://github.com/zswanson92/Capstone-project/wiki/Features-List)
+MVP Features List
