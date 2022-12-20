@@ -7,10 +7,10 @@ When I navigate to /business/create:
 * I can create and define a new business, with hours of operation, location (mapped), details of the store and images as well.
 
 ## Viewing businesses:
-* As a logged in or logged out user, I want to be able to view a list of businesses that will vary in organization based on my input
+* As a logged in or logged out user, I want to be able to view a list of businesses from either the splash page or by clicking a view all businesses navbar button
 
 When I'm on /businesses:
-* I can see a list of 15 businesses relevant to the search I entered or are close to me by proximity or defined by another search parameter.
+* I can see a list of businesses.
 * I can click on a business that will take me to a link with the details of the clicked business.
 
 When I'm on /businesses/:businessId:
