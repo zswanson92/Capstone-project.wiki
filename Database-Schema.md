@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/68711430/208552378-79bde076-3d27-420c-b956-b4b697017b74.png)
+![image](https://user-images.githubusercontent.com/68711430/208727807-d5c9fab5-a562-4672-85e0-768d2e2a3971.png)
 
 Table User {
   id integer
@@ -30,16 +30,11 @@ Table Reviews {
   userid integer
   businessid integer
   review string
+  image_url string
   stars integer
   created_at datetime
   updated_at datetime
   
-}
-
-Table Images {
-  id integer
-  reviewid integer
-  img_url string
 }
 
 Table Likes {
@@ -59,4 +54,3 @@ Ref: "Reviews"."id" < "Likes"."reviewid"
 
 Ref: "User"."id" < "Likes"."userid"
 
-Ref: "Reviews"."id" < "Images"."reviewid"
