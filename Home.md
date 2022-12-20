@@ -8,3 +8,6 @@ MVP Features List
 
 ## [Wireframes](https://github.com/zswanson92/Capstone-project/wiki/Wireframes)
 WireFrames
+
+## [Database Schema](https://github.com/zswanson92/Capstone-project/wiki/Database-Schema)
+Database Schema
