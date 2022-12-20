@@ -18,14 +18,20 @@ Zelp! is a Yelp! clone and is a website primarily designed for businesses to sha
 * Logged in users can edit and delete reviews that they own on business pages.
 * All users (logged in and logged out) can see reviews listed on business pages.
 
-# 4. Review voting
-* Logged in users can add reactions to reviews that are not their own, such as "useful", "funny", "cool" to increase visibility of reviews and share opinions without explicitly leaving a review.
-* Logged in users can remove reactions to reviews that are not their own, such as "useful", "funny", "cool".
-* All users (logged in and logged out) can see review reactions on business pages.
+# 4. Profiles
+Users can create profiles including their bio's, locations, professions, years of experience, and profile pictures.
+Users can edit profiles including their bio's, locations, professions, years of experience, and profile pictures.
+Users can delete their own profiles by deleting their registered accounts.
+Users can read others profile information when they navigate to a users page.
 
-# 5. Maps
+# 5. Review likes
+* Logged in users can add likes to reviews that are not their own, to increase visibility of reviews and share opinions without explicitly leaving a review.
+* Logged in users can remove likes to reviews that are not their own.
+* All users (logged in and logged out) can see review likes on business pages.
 
-# 6. Searchbar
+# 6 (bonus). Maps
+
+# 7 (bonus). Searchbar
 * All users, and unregistered visitors, can use the Search Bar to find a Business.
 * All users, and unregistered visitors, can change and remove their Search parameters.
 * All users, and unregistered visitors, can view the Questions returned by their Search parameters.
